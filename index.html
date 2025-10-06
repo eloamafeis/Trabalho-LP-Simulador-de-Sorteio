@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- O “cabeçalho” da página, aqui estão as informações que o navegador usa. -->
+  <meta charset="UTF-8">
+  <!--  entende acentos e caracteres especiais, como "ç", "á", etc.  -->
+  <title>Simulador de Sorteio</title>
+  <!--  Define o nome da aba do navegador.  -->
+  <link rel="stylesheet" href="style.css">
+   <!--  Liga o arquivo de estilo (CSS) à página.  -->
+</head>
+<body>
+    <!--  O <body> é o corpo da página — tudo que o usuário vê na tela vai dentro dele. -->
+  <div class="container">
+    <!--  Um “bloco” que vai juntar tudo do sorteio num mesmo lugar
+ -->
+    <h2>Simulador de Sorteio</h2>
+     <!--   Um título grande.   -->
+
+         <label>Início: <input type="number" id="inicio" value="1"></label>
+         <label>Fim: <input type="number" id="fim" value="75"></label>
+         <label>Quantidade: <input type="number" id="quantidade" value="75"></label>
+     <!--   Mostra um texto “Início:” e um campo pra digitar número.
+id="inicio" serve pra o JavaScript encontrar esse campo depois. Os outros dois funcionam do mesmo jeito.
+   -->
+
+    <button onclick="sortear()">Sortear</button>
+    <button onclick="reiniciar()">Reiniciar</button>
+     <!--   Dois botões:
+        Um chama a função sortear() (faz o sorteio)
+        Outro chama reiniciar() (limpa tudo)   -->
+
+    <h3>Números sorteados:</h3>
+    <!--    Um subtítulo pra mostrar onde os números vão aparecer.-->
+    <div id="resultados"></div>
+  </div>
+ <!--    Um espaço vazio onde o JavaScript vai mostrar os números sorteados.   -->
+
+
+  <!-- Aqui o HTML chama o JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
